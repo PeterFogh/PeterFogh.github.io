@@ -5,81 +5,13 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Hosinfo+
 BEGIN:VEVENT
-SUMMARY: /  bf
-DTSTART;TZID=Europe/Copenhagen:20261116T000000
-DTEND;TZID=Europe/Copenhagen:20261116T235900
-DTSTAMP:20261115T230000Z
-UID:b20261116111bf700bf
-DESCRIPTION: -  bf    (Aendret sidst: 06-12-2026 20:41:21)
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:>> CT/UL AMA  /  Senvagt
-DTSTART;TZID=Europe/Copenhagen:20261117T073000
-DTEND;TZID=Europe/Copenhagen:20261117T163000
-DTSTAMP:20261117T063000Z
-UID:b20261117111LSV07301630100CTULAMASenvagt
-DESCRIPTION:Hosinfo description: "07:30 - 16:30      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2026-11-17 07:30:00+0100'\, t
- z='Europe/Copenhagen') - hosinfo_end = Timestamp('2026-11-17 16:30:00+0100
- '\, tz='Europe/Copenhagen')
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Ultralyd
-DTSTART;TZID=Europe/Copenhagen:20261118T073000
-DTEND;TZID=Europe/Copenhagen:20261118T150000
-DTSTAMP:20261118T063000Z
-UID:b20261118111dv07301500100Ultralyd
-DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2026-11-18 07:30:00+0100'\, t
- z='Europe/Copenhagen') - hosinfo_end = Timestamp('2026-11-18 15:00:00+0100
- '\, tz='Europe/Copenhagen')
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:
-DTSTART;TZID=Europe/Copenhagen:20261119T073000
-DTEND;TZID=Europe/Copenhagen:20261119T150000
-DTSTAMP:20261119T063000Z
-UID:b2026111911107301500790\\\\100
-DESCRIPTION:Hosinfo description: "07:30 - 15:00 Syg    (Aendret sidst: 06-
- 12-2026 20:41:21)"\nhosinfo_start = Timestamp('2026-11-19 07:30:00+0100'\,
-  tz='Europe/Copenhagen') - hosinfo_end = Timestamp('2026-11-19 15:00:00+01
- 00'\, tz='Europe/Copenhagen')
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Ul-3
-DTSTART;TZID=Europe/Copenhagen:20261120T073000
-DTEND;TZID=Europe/Copenhagen:20261120T143000
-DTSTAMP:20261120T063000Z
-UID:b20261120111dvf07301430100Ul3
-DESCRIPTION:Hosinfo description: "07:30 - 14:30      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2026-11-20 07:30:00+0100'\, t
- z='Europe/Copenhagen') - hosinfo_end = Timestamp('2026-11-20 14:30:00+0100
- '\, tz='Europe/Copenhagen')
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY: /  bf
-DTSTART;TZID=Europe/Copenhagen:20261121T000000
-DTEND;TZID=Europe/Copenhagen:20261121T235900
-DTSTAMP:20261120T230000Z
-UID:b20261121111bf700bf
-DESCRIPTION: -  bf    (Aendret sidst: 06-12-2026 20:41:21)
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY: /  bf
-DTSTART;TZID=Europe/Copenhagen:20261122T000000
-DTEND;TZID=Europe/Copenhagen:20261122T235900
-DTSTAMP:20261121T230000Z
-UID:b20261122111bf700bf
-DESCRIPTION: -  bf    (Aendret sidst: 06-12-2026 20:41:21)
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:a
 DTSTART;TZID=Europe/Copenhagen:20261123T143000
 DTEND;TZID=Europe/Copenhagen:20261123T220000
 DTSTAMP:20261123T133000Z
 UID:b20261123111a14302200100a
-DESCRIPTION:Hosinfo description: "14:30 - 22:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2026-11-23 14:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "14:30 - 22:00      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2026-11-23 14:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2026-11-23 22:00:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -89,8 +21,8 @@ DTSTART;TZID=Europe/Copenhagen:20261124T073000
 DTEND;TZID=Europe/Copenhagen:20261124T150000
 DTSTAMP:20261124T063000Z
 UID:b20261124111dv07301500100CT3
-DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2026-11-24 07:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2026-11-24 07:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2026-11-24 15:00:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -100,8 +32,8 @@ DTSTART;TZID=Europe/Copenhagen:20261125T073000
 DTEND;TZID=Europe/Copenhagen:20261125T150000
 DTSTAMP:20261125T063000Z
 UID:b2026112511107301500790\\\\100
-DESCRIPTION:Hosinfo description: "07:30 - 15:00 Syg    (Aendret sidst: 06-
- 12-2026 20:41:21)"\nhosinfo_start = Timestamp('2026-11-25 07:30:00+0100'\,
+DESCRIPTION:Hosinfo description: "07:30 - 15:00 Syg    (Aendret sidst: 07-
+ 12-2026 16:41:16)"\nhosinfo_start = Timestamp('2026-11-25 07:30:00+0100'\,
   tz='Europe/Copenhagen') - hosinfo_end = Timestamp('2026-11-25 15:00:00+01
  00'\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -111,8 +43,8 @@ DTSTART;TZID=Europe/Copenhagen:20261126T073000
 DTEND;TZID=Europe/Copenhagen:20261126T150000
 DTSTAMP:20261126T063000Z
 UID:b20261126111dv07301500100Blaa
-DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2026-11-26 07:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2026-11-26 07:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2026-11-26 15:00:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -122,8 +54,8 @@ DTSTART;TZID=Europe/Copenhagen:20261127T073000
 DTEND;TZID=Europe/Copenhagen:20261127T143000
 DTSTAMP:20261127T063000Z
 UID:b20261127111dvf07301430100Ul3
-DESCRIPTION:Hosinfo description: "07:30 - 14:30      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2026-11-27 07:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 14:30      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2026-11-27 07:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2026-11-27 14:30:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -133,7 +65,7 @@ DTSTART;TZID=Europe/Copenhagen:20261128T000000
 DTEND;TZID=Europe/Copenhagen:20261128T235900
 DTSTAMP:20261127T230000Z
 UID:b20261128111bf700bf
-DESCRIPTION: -  bf    (Aendret sidst: 06-12-2026 20:41:21)
+DESCRIPTION: -  bf    (Aendret sidst: 07-12-2026 16:41:16)
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY: /  bf
@@ -141,7 +73,7 @@ DTSTART;TZID=Europe/Copenhagen:20261129T000000
 DTEND;TZID=Europe/Copenhagen:20261129T235900
 DTSTAMP:20261128T230000Z
 UID:b20261129111bf700bf
-DESCRIPTION: -  bf    (Aendret sidst: 06-12-2026 20:41:21)
+DESCRIPTION: -  bf    (Aendret sidst: 07-12-2026 16:41:16)
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Ultralyd
@@ -149,8 +81,8 @@ DTSTART;TZID=Europe/Copenhagen:20261130T073000
 DTEND;TZID=Europe/Copenhagen:20261130T150000
 DTSTAMP:20261130T063000Z
 UID:b20261130111dv07301500100Ultralyd
-DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2026-11-30 07:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2026-11-30 07:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2026-11-30 15:00:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -160,8 +92,8 @@ DTSTART;TZID=Europe/Copenhagen:20261201T073000
 DTEND;TZID=Europe/Copenhagen:20261201T150000
 DTSTAMP:20261201T063000Z
 UID:b20261201111dv07301500100Ul3
-DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2026-12-01 07:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2026-12-01 07:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2026-12-01 15:00:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -171,8 +103,8 @@ DTSTART;TZID=Europe/Copenhagen:20261202T073000
 DTEND;TZID=Europe/Copenhagen:20261202T150000
 DTSTAMP:20261202T063000Z
 UID:b20261202111dv07301500100Ultralyd
-DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2026-12-02 07:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2026-12-02 07:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2026-12-02 15:00:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -182,8 +114,8 @@ DTSTART;TZID=Europe/Copenhagen:20261203T073000
 DTEND;TZID=Europe/Copenhagen:20261203T150000
 DTSTAMP:20261203T063000Z
 UID:b20261203111dv07301500100Blaa
-DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2026-12-03 07:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2026-12-03 07:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2026-12-03 15:00:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -194,7 +126,7 @@ DTEND;TZID=Europe/Copenhagen:20261204T081500
 DTSTAMP:20261204T063000Z
 UID:b202612041110730081573008151430100Blaaferie
 DESCRIPTION:Hosinfo description: "07:30 - 08:15 Ferie /  08:15 - 14:30    
-   (Aendret sidst: 06-12"\nhosinfo_start = Timestamp('2026-12-04 07:30:00+0
+   (Aendret sidst: 07-12"\nhosinfo_start = Timestamp('2026-12-04 07:30:00+0
  100'\, tz='Europe/Copenhagen') - hosinfo_end = Timestamp('2026-12-04 08:15
  :00+0100'\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -204,7 +136,7 @@ DTSTART;TZID=Europe/Copenhagen:20261205T000000
 DTEND;TZID=Europe/Copenhagen:20261205T235900
 DTSTAMP:20261204T230000Z
 UID:b20261205111bf700bf
-DESCRIPTION: -  bf    (Aendret sidst: 06-12-2026 20:41:21)
+DESCRIPTION: -  bf    (Aendret sidst: 07-12-2026 16:41:16)
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY: /  bf
@@ -212,7 +144,7 @@ DTSTART;TZID=Europe/Copenhagen:20261206T000000
 DTEND;TZID=Europe/Copenhagen:20261206T235900
 DTSTAMP:20261205T230000Z
 UID:b20261206111bf700bf
-DESCRIPTION: -  bf    (Aendret sidst: 06-12-2026 20:41:21)
+DESCRIPTION: -  bf    (Aendret sidst: 07-12-2026 16:41:16)
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY: /  ferie
@@ -221,7 +153,7 @@ DTEND;TZID=Europe/Copenhagen:20261207T150000
 DTSTAMP:20261207T063000Z
 UID:b2026120711107301500730ferie
 DESCRIPTION:Hosinfo description: "07:30 - 15:00 Ferie    (Aendret sidst: 0
- 6-12-2026 20:41:21)"\nhosinfo_start = Timestamp('2026-12-07 07:30:00+0100'
+ 7-12-2026 16:41:16)"\nhosinfo_start = Timestamp('2026-12-07 07:30:00+0100'
  \, tz='Europe/Copenhagen') - hosinfo_end = Timestamp('2026-12-07 15:00:00+
  0100'\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -231,8 +163,8 @@ DTSTART;TZID=Europe/Copenhagen:20261208T073000
 DTEND;TZID=Europe/Copenhagen:20261208T150000
 DTSTAMP:20261208T063000Z
 UID:b20261208111dv07301500100CTULAMA
-DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2026-12-08 07:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2026-12-08 07:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2026-12-08 15:00:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -242,8 +174,8 @@ DTSTART;TZID=Europe/Copenhagen:20261209T073000
 DTEND;TZID=Europe/Copenhagen:20261209T163000
 DTSTAMP:20261209T063000Z
 UID:b20261209111LSV07301630100Ul3Senvagt
-DESCRIPTION:Hosinfo description: "07:30 - 16:30      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2026-12-09 07:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 16:30      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2026-12-09 07:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2026-12-09 16:30:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -253,8 +185,8 @@ DTSTART;TZID=Europe/Copenhagen:20261210T073000
 DTEND;TZID=Europe/Copenhagen:20261210T150000
 DTSTAMP:20261210T063000Z
 UID:b20261210111dv07301500100CT3
-DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2026-12-10 07:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2026-12-10 07:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2026-12-10 15:00:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -264,7 +196,7 @@ DTSTART;TZID=Europe/Copenhagen:20261211T000000
 DTEND;TZID=Europe/Copenhagen:20261211T235900
 DTSTAMP:20261210T230000Z
 UID:b20261211111bf700bf
-DESCRIPTION: -  bf    (Aendret sidst: 06-12-2026 20:41:21)
+DESCRIPTION: -  bf    (Aendret sidst: 07-12-2026 16:41:16)
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:a
@@ -272,8 +204,8 @@ DTSTART;TZID=Europe/Copenhagen:20261212T143000
 DTEND;TZID=Europe/Copenhagen:20261212T220000
 DTSTAMP:20261212T133000Z
 UID:b20261212111a14302200100a
-DESCRIPTION:Hosinfo description: "14:30 - 22:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2026-12-12 14:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "14:30 - 22:00      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2026-12-12 14:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2026-12-12 22:00:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -283,8 +215,8 @@ DTSTART;TZID=Europe/Copenhagen:20261213T143000
 DTEND;TZID=Europe/Copenhagen:20261213T220000
 DTSTAMP:20261213T133000Z
 UID:b20261213111a14302200100a
-DESCRIPTION:Hosinfo description: "14:30 - 22:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2026-12-13 14:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "14:30 - 22:00      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2026-12-13 14:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2026-12-13 22:00:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -294,8 +226,8 @@ DTSTART;TZID=Europe/Copenhagen:20261214T090000
 DTEND;TZID=Europe/Copenhagen:20261214T163000
 DTSTAMP:20261214T080000Z
 UID:b20261214111SV09001630100EkstraSenvagt
-DESCRIPTION:Hosinfo description: "09:00 - 16:30      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2026-12-14 09:00:00+0100'\, t
+DESCRIPTION:Hosinfo description: "09:00 - 16:30      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2026-12-14 09:00:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2026-12-14 16:30:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -306,7 +238,7 @@ DTEND;TZID=Europe/Copenhagen:20261215T150000
 DTSTAMP:20261215T063000Z
 UID:b2026121511107301500730ferie
 DESCRIPTION:Hosinfo description: "07:30 - 15:00 Ferie    (Aendret sidst: 0
- 6-12-2026 20:41:21)"\nhosinfo_start = Timestamp('2026-12-15 07:30:00+0100'
+ 7-12-2026 16:41:16)"\nhosinfo_start = Timestamp('2026-12-15 07:30:00+0100'
  \, tz='Europe/Copenhagen') - hosinfo_end = Timestamp('2026-12-15 15:00:00+
  0100'\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -316,7 +248,7 @@ DTSTART;TZID=Europe/Copenhagen:20261216T000000
 DTEND;TZID=Europe/Copenhagen:20261216T235900
 DTSTAMP:20261215T230000Z
 UID:b20261216111bf700bf
-DESCRIPTION: -  bf    (Aendret sidst: 06-12-2026 20:41:21)
+DESCRIPTION: -  bf    (Aendret sidst: 07-12-2026 16:41:16)
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Ul-3
@@ -324,8 +256,8 @@ DTSTART;TZID=Europe/Copenhagen:20261217T073000
 DTEND;TZID=Europe/Copenhagen:20261217T150000
 DTSTAMP:20261217T063000Z
 UID:b20261217111DV07301500100Ul3
-DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2026-12-17 07:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2026-12-17 07:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2026-12-17 15:00:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -335,8 +267,8 @@ DTSTART;TZID=Europe/Copenhagen:20261218T073000
 DTEND;TZID=Europe/Copenhagen:20261218T143000
 DTSTAMP:20261218T063000Z
 UID:b20261218111dvf07301430100CT1
-DESCRIPTION:Hosinfo description: "07:30 - 14:30      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2026-12-18 07:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 14:30      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2026-12-18 07:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2026-12-18 14:30:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -346,7 +278,7 @@ DTSTART;TZID=Europe/Copenhagen:20261219T000000
 DTEND;TZID=Europe/Copenhagen:20261219T235900
 DTSTAMP:20261218T230000Z
 UID:b20261219111bf700bf
-DESCRIPTION: -  bf    (Aendret sidst: 06-12-2026 20:41:21)
+DESCRIPTION: -  bf    (Aendret sidst: 07-12-2026 16:41:16)
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY: /  bf
@@ -354,7 +286,7 @@ DTSTART;TZID=Europe/Copenhagen:20261220T000000
 DTEND;TZID=Europe/Copenhagen:20261220T235900
 DTSTAMP:20261219T230000Z
 UID:b20261220111bf700bf
-DESCRIPTION: -  bf    (Aendret sidst: 06-12-2026 20:41:21)
+DESCRIPTION: -  bf    (Aendret sidst: 07-12-2026 16:41:16)
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:A forvagt
@@ -373,8 +305,8 @@ DTSTART;TZID=Europe/Copenhagen:20261223T073000
 DTEND;TZID=Europe/Copenhagen:20261223T150000
 DTSTAMP:20261223T063000Z
 UID:b20261223111dv07301500100CTULAMA
-DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2026-12-23 07:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2026-12-23 07:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2026-12-23 15:00:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -390,7 +322,7 @@ DTSTART;TZID=Europe/Copenhagen:20261227T000000
 DTEND;TZID=Europe/Copenhagen:20261227T235900
 DTSTAMP:20261226T230000Z
 UID:b20261227111bf700bf
-DESCRIPTION: -  bf    (Aendret sidst: 06-12-2026 20:41:21)
+DESCRIPTION: -  bf    (Aendret sidst: 07-12-2026 16:41:16)
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Ul-3
@@ -398,8 +330,8 @@ DTSTART;TZID=Europe/Copenhagen:20261228T073000
 DTEND;TZID=Europe/Copenhagen:20261228T150000
 DTSTAMP:20261228T063000Z
 UID:b20261228111dv07301500100Ul3
-DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2026-12-28 07:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2026-12-28 07:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2026-12-28 15:00:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -409,8 +341,8 @@ DTSTART;TZID=Europe/Copenhagen:20261229T073000
 DTEND;TZID=Europe/Copenhagen:20261229T150000
 DTSTAMP:20261229T063000Z
 UID:b20261229111dv07301500100Blaa
-DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2026-12-29 07:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2026-12-29 07:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2026-12-29 15:00:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -420,8 +352,8 @@ DTSTART;TZID=Europe/Copenhagen:20261230T073000
 DTEND;TZID=Europe/Copenhagen:20261230T150000
 DTSTAMP:20261230T063000Z
 UID:b20261230111dv07301500100Blaa
-DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2026-12-30 07:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2026-12-30 07:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2026-12-30 15:00:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -444,7 +376,7 @@ DTSTART;TZID=Europe/Copenhagen:20270102T000000
 DTEND;TZID=Europe/Copenhagen:20270102T235900
 DTSTAMP:20270101T230000Z
 UID:b20270102111bf700bf
-DESCRIPTION: -  bf    (Aendret sidst: 06-12-2026 20:41:21)
+DESCRIPTION: -  bf    (Aendret sidst: 07-12-2026 16:41:16)
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY: /  bf
@@ -452,7 +384,7 @@ DTSTART;TZID=Europe/Copenhagen:20270103T000000
 DTEND;TZID=Europe/Copenhagen:20270103T235900
 DTSTAMP:20270102T230000Z
 UID:b20270103111bf700bf
-DESCRIPTION: -  bf    (Aendret sidst: 06-12-2026 20:41:21)
+DESCRIPTION: -  bf    (Aendret sidst: 07-12-2026 16:41:16)
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY: /  bf
@@ -460,7 +392,7 @@ DTSTART;TZID=Europe/Copenhagen:20270104T000000
 DTEND;TZID=Europe/Copenhagen:20270104T235900
 DTSTAMP:20270103T230000Z
 UID:b20270104111bf700bf
-DESCRIPTION: -  bf    (Aendret sidst: 06-12-2026 20:41:21)
+DESCRIPTION: -  bf    (Aendret sidst: 07-12-2026 16:41:16)
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY: /  bf
@@ -468,7 +400,7 @@ DTSTART;TZID=Europe/Copenhagen:20270105T000000
 DTEND;TZID=Europe/Copenhagen:20270105T235900
 DTSTAMP:20270104T230000Z
 UID:b20270105111bf700bf
-DESCRIPTION: -  bf    (Aendret sidst: 06-12-2026 20:41:21)
+DESCRIPTION: -  bf    (Aendret sidst: 07-12-2026 16:41:16)
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:AMA blaa
@@ -476,8 +408,8 @@ DTSTART;TZID=Europe/Copenhagen:20270106T073000
 DTEND;TZID=Europe/Copenhagen:20270106T150000
 DTSTAMP:20270106T063000Z
 UID:b20270106111dv07301500100AMAblaa
-DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-01-06 07:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-01-06 07:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-01-06 15:00:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -487,8 +419,8 @@ DTSTART;TZID=Europe/Copenhagen:20270107T073000
 DTEND;TZID=Europe/Copenhagen:20270107T150000
 DTSTAMP:20270107T063000Z
 UID:b20270107111dv07301500100Ultralyd
-DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-01-07 07:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-01-07 07:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-01-07 15:00:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -498,8 +430,8 @@ DTSTART;TZID=Europe/Copenhagen:20270108T073000
 DTEND;TZID=Europe/Copenhagen:20270108T143000
 DTSTAMP:20270108T063000Z
 UID:b20270108111dvf07301430100Ul3
-DESCRIPTION:Hosinfo description: "07:30 - 14:30      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-01-08 07:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 14:30      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-01-08 07:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-01-08 14:30:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -509,8 +441,8 @@ DTSTART;TZID=Europe/Copenhagen:20270109T090000
 DTEND;TZID=Europe/Copenhagen:20270109T163000
 DTSTAMP:20270109T080000Z
 UID:b20270109111SV09001630100Senvagt
-DESCRIPTION:Hosinfo description: "09:00 - 16:30      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-01-09 09:00:00+0100'\, t
+DESCRIPTION:Hosinfo description: "09:00 - 16:30      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-01-09 09:00:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-01-09 16:30:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -520,8 +452,8 @@ DTSTART;TZID=Europe/Copenhagen:20270110T073000
 DTEND;TZID=Europe/Copenhagen:20270110T150000
 DTSTAMP:20270110T063000Z
 UID:b20270110111dv07301500100Weekenddag
-DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-01-10 07:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-01-10 07:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-01-10 15:00:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -531,7 +463,7 @@ DTSTART;TZID=Europe/Copenhagen:20270111T000000
 DTEND;TZID=Europe/Copenhagen:20270111T235900
 DTSTAMP:20270110T230000Z
 UID:b20270111111bf700bf
-DESCRIPTION: -  bf    (Aendret sidst: 06-12-2026 20:41:21)
+DESCRIPTION: -  bf    (Aendret sidst: 07-12-2026 16:41:16)
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:>> Ekstra  /  Senvagt
@@ -539,8 +471,8 @@ DTSTART;TZID=Europe/Copenhagen:20270112T073000
 DTEND;TZID=Europe/Copenhagen:20270112T163000
 DTSTAMP:20270112T063000Z
 UID:b20270112111LSV07301630100EkstraSenvagt
-DESCRIPTION:Hosinfo description: "07:30 - 16:30      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-01-12 07:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 16:30      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-01-12 07:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-01-12 16:30:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -550,8 +482,8 @@ DTSTART;TZID=Europe/Copenhagen:20270113T073000
 DTEND;TZID=Europe/Copenhagen:20270113T150000
 DTSTAMP:20270113T063000Z
 UID:b20270113111dv07301500100CT1
-DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-01-13 07:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-01-13 07:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-01-13 15:00:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -572,7 +504,7 @@ DTSTART;TZID=Europe/Copenhagen:20270116T000000
 DTEND;TZID=Europe/Copenhagen:20270116T235900
 DTSTAMP:20270115T230000Z
 UID:b20270116111bf700bf
-DESCRIPTION: -  bf    (Aendret sidst: 06-12-2026 20:41:21)
+DESCRIPTION: -  bf    (Aendret sidst: 07-12-2026 16:41:16)
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY: /  bf
@@ -580,7 +512,7 @@ DTSTART;TZID=Europe/Copenhagen:20270117T000000
 DTEND;TZID=Europe/Copenhagen:20270117T235900
 DTSTAMP:20270116T230000Z
 UID:b20270117111bf700bf
-DESCRIPTION: -  bf    (Aendret sidst: 06-12-2026 20:41:21)
+DESCRIPTION: -  bf    (Aendret sidst: 07-12-2026 16:41:16)
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:a
@@ -588,8 +520,8 @@ DTSTART;TZID=Europe/Copenhagen:20270118T143000
 DTEND;TZID=Europe/Copenhagen:20270118T220000
 DTSTAMP:20270118T133000Z
 UID:b20270118111a14302200100a
-DESCRIPTION:Hosinfo description: "14:30 - 22:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-01-18 14:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "14:30 - 22:00      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-01-18 14:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-01-18 22:00:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -599,8 +531,8 @@ DTSTART;TZID=Europe/Copenhagen:20270119T073000
 DTEND;TZID=Europe/Copenhagen:20270119T150000
 DTSTAMP:20270119T063000Z
 UID:b20270119111dv07301500100Ultralyd
-DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-01-19 07:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-01-19 07:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-01-19 15:00:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -610,8 +542,8 @@ DTSTART;TZID=Europe/Copenhagen:20270120T073000
 DTEND;TZID=Europe/Copenhagen:20270120T150000
 DTSTAMP:20270120T063000Z
 UID:b20270120111dv07301500100Ekstra
-DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-01-20 07:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-01-20 07:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-01-20 15:00:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -621,8 +553,8 @@ DTSTART;TZID=Europe/Copenhagen:20270121T073000
 DTEND;TZID=Europe/Copenhagen:20270121T150000
 DTSTAMP:20270121T063000Z
 UID:b20270121111dv07301500100Ul3
-DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-01-21 07:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-01-21 07:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-01-21 15:00:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -632,8 +564,8 @@ DTSTART;TZID=Europe/Copenhagen:20270122T073000
 DTEND;TZID=Europe/Copenhagen:20270122T143000
 DTSTAMP:20270122T063000Z
 UID:b20270122111dvf07301430100AMAblaa
-DESCRIPTION:Hosinfo description: "07:30 - 14:30      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-01-22 07:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 14:30      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-01-22 07:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-01-22 14:30:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -643,7 +575,7 @@ DTSTART;TZID=Europe/Copenhagen:20270123T000000
 DTEND;TZID=Europe/Copenhagen:20270123T235900
 DTSTAMP:20270122T230000Z
 UID:b20270123111bf700bf
-DESCRIPTION: -  bf    (Aendret sidst: 06-12-2026 20:41:21)
+DESCRIPTION: -  bf    (Aendret sidst: 07-12-2026 16:41:16)
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY: /  bf
@@ -651,7 +583,7 @@ DTSTART;TZID=Europe/Copenhagen:20270124T000000
 DTEND;TZID=Europe/Copenhagen:20270124T235900
 DTSTAMP:20270123T230000Z
 UID:b20270124111bf700bf
-DESCRIPTION: -  bf    (Aendret sidst: 06-12-2026 20:41:21)
+DESCRIPTION: -  bf    (Aendret sidst: 07-12-2026 16:41:16)
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:CT 2
@@ -659,8 +591,8 @@ DTSTART;TZID=Europe/Copenhagen:20270125T073000
 DTEND;TZID=Europe/Copenhagen:20270125T150000
 DTSTAMP:20270125T063000Z
 UID:b20270125111dv07301500100CT2
-DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-01-25 07:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-01-25 07:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-01-25 15:00:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -670,8 +602,8 @@ DTSTART;TZID=Europe/Copenhagen:20270126T073000
 DTEND;TZID=Europe/Copenhagen:20270126T150000
 DTSTAMP:20270126T063000Z
 UID:b20270126111dv07301500100Ekstra
-DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-01-26 07:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-01-26 07:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-01-26 15:00:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -681,8 +613,8 @@ DTSTART;TZID=Europe/Copenhagen:20270127T073000
 DTEND;TZID=Europe/Copenhagen:20270127T150000
 DTSTAMP:20270127T063000Z
 UID:b20270127111dv07301500100CT2
-DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-01-27 07:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-01-27 07:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-01-27 15:00:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -692,8 +624,8 @@ DTSTART;TZID=Europe/Copenhagen:20270128T073000
 DTEND;TZID=Europe/Copenhagen:20270128T150000
 DTSTAMP:20270128T063000Z
 UID:b20270128111dv07301500100Ekstra
-DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-01-28 07:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-01-28 07:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-01-28 15:00:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -703,8 +635,8 @@ DTSTART;TZID=Europe/Copenhagen:20270129T073000
 DTEND;TZID=Europe/Copenhagen:20270129T143000
 DTSTAMP:20270129T063000Z
 UID:b20270129111dvf07301430100Ekstra
-DESCRIPTION:Hosinfo description: "07:30 - 14:30      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-01-29 07:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 14:30      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-01-29 07:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-01-29 14:30:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -714,7 +646,7 @@ DTSTART;TZID=Europe/Copenhagen:20270130T000000
 DTEND;TZID=Europe/Copenhagen:20270130T235900
 DTSTAMP:20270129T230000Z
 UID:b20270130111bf700bf
-DESCRIPTION: -  bf    (Aendret sidst: 06-12-2026 20:41:21)
+DESCRIPTION: -  bf    (Aendret sidst: 07-12-2026 16:41:16)
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY: /  bf
@@ -722,27 +654,27 @@ DTSTART;TZID=Europe/Copenhagen:20270131T000000
 DTEND;TZID=Europe/Copenhagen:20270131T235900
 DTSTAMP:20270130T230000Z
 UID:b20270131111bf700bf
-DESCRIPTION: -  bf    (Aendret sidst: 06-12-2026 20:41:21)
+DESCRIPTION: -  bf    (Aendret sidst: 07-12-2026 16:41:16)
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Ekstra
+SUMMARY:AMA blaa
 DTSTART;TZID=Europe/Copenhagen:20270201T073000
 DTEND;TZID=Europe/Copenhagen:20270201T150000
 DTSTAMP:20270201T063000Z
-UID:b20270201111dv07301500100Ekstra
-DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-02-01 07:30:00+0100'\, t
+UID:b20270201111dv07301500100AMAblaa
+DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-02-01 07:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-02-01 15:00:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Ekstra
+SUMMARY:Ultralyd
 DTSTART;TZID=Europe/Copenhagen:20270202T073000
 DTEND;TZID=Europe/Copenhagen:20270202T150000
 DTSTAMP:20270202T063000Z
-UID:b20270202111dv07301500100Ekstra
-DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-02-02 07:30:00+0100'\, t
+UID:b20270202111dv07301500100Ultralyd
+DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-02-02 07:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-02-02 15:00:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -752,8 +684,8 @@ DTSTART;TZID=Europe/Copenhagen:20270203T090000
 DTEND;TZID=Europe/Copenhagen:20270203T163000
 DTSTAMP:20270203T080000Z
 UID:b20270203111SV09001630100EkstraSenvagt
-DESCRIPTION:Hosinfo description: "09:00 - 16:30      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-02-03 09:00:00+0100'\, t
+DESCRIPTION:Hosinfo description: "09:00 - 16:30      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-02-03 09:00:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-02-03 16:30:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -763,8 +695,8 @@ DTSTART;TZID=Europe/Copenhagen:20270204T073000
 DTEND;TZID=Europe/Copenhagen:20270204T150000
 DTSTAMP:20270204T063000Z
 UID:b20270204111dv07301500100CT2
-DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-02-04 07:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-02-04 07:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-02-04 15:00:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -774,7 +706,7 @@ DTSTART;TZID=Europe/Copenhagen:20270205T000000
 DTEND;TZID=Europe/Copenhagen:20270205T235900
 DTSTAMP:20270204T230000Z
 UID:b20270205111bf700bf
-DESCRIPTION: -  bf    (Aendret sidst: 06-12-2026 20:41:21)
+DESCRIPTION: -  bf    (Aendret sidst: 07-12-2026 16:41:16)
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:a
@@ -782,8 +714,8 @@ DTSTART;TZID=Europe/Copenhagen:20270206T143000
 DTEND;TZID=Europe/Copenhagen:20270206T220000
 DTSTAMP:20270206T133000Z
 UID:b20270206111a14302200100a
-DESCRIPTION:Hosinfo description: "14:30 - 22:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-02-06 14:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "14:30 - 22:00      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-02-06 14:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-02-06 22:00:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -793,8 +725,8 @@ DTSTART;TZID=Europe/Copenhagen:20270207T143000
 DTEND;TZID=Europe/Copenhagen:20270207T220000
 DTSTAMP:20270207T133000Z
 UID:b20270207111a14302200100a
-DESCRIPTION:Hosinfo description: "14:30 - 22:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-02-07 14:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "14:30 - 22:00      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-02-07 14:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-02-07 22:00:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -804,8 +736,8 @@ DTSTART;TZID=Europe/Copenhagen:20270208T090000
 DTEND;TZID=Europe/Copenhagen:20270208T163000
 DTSTAMP:20270208T080000Z
 UID:b20270208111SV09001630100EkstraSenvagt
-DESCRIPTION:Hosinfo description: "09:00 - 16:30      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-02-08 09:00:00+0100'\, t
+DESCRIPTION:Hosinfo description: "09:00 - 16:30      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-02-08 09:00:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-02-08 16:30:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -815,8 +747,8 @@ DTSTART;TZID=Europe/Copenhagen:20270209T073000
 DTEND;TZID=Europe/Copenhagen:20270209T150000
 DTSTAMP:20270209T063000Z
 UID:b20270209111dv07301500100Blaa
-DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-02-09 07:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-02-09 07:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-02-09 15:00:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -826,7 +758,7 @@ DTSTART;TZID=Europe/Copenhagen:20270210T000000
 DTEND;TZID=Europe/Copenhagen:20270210T235900
 DTSTAMP:20270209T230000Z
 UID:b20270210111bf700bf
-DESCRIPTION: -  bf    (Aendret sidst: 06-12-2026 20:41:21)
+DESCRIPTION: -  bf    (Aendret sidst: 07-12-2026 16:41:16)
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Ekstra
@@ -834,8 +766,8 @@ DTSTART;TZID=Europe/Copenhagen:20270211T073000
 DTEND;TZID=Europe/Copenhagen:20270211T150000
 DTSTAMP:20270211T063000Z
 UID:b20270211111dv07301500100Ekstra
-DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-02-11 07:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-02-11 07:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-02-11 15:00:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -845,8 +777,8 @@ DTSTART;TZID=Europe/Copenhagen:20270212T073000
 DTEND;TZID=Europe/Copenhagen:20270212T143000
 DTSTAMP:20270212T063000Z
 UID:b20270212111dvf07301430100AMAblaa
-DESCRIPTION:Hosinfo description: "07:30 - 14:30      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-02-12 07:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 14:30      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-02-12 07:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-02-12 14:30:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -856,7 +788,7 @@ DTSTART;TZID=Europe/Copenhagen:20270213T000000
 DTEND;TZID=Europe/Copenhagen:20270213T235900
 DTSTAMP:20270212T230000Z
 UID:b20270213111bf700bf
-DESCRIPTION: -  bf    (Aendret sidst: 06-12-2026 20:41:21)
+DESCRIPTION: -  bf    (Aendret sidst: 07-12-2026 16:41:16)
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY: /  bf
@@ -864,7 +796,7 @@ DTSTART;TZID=Europe/Copenhagen:20270214T000000
 DTEND;TZID=Europe/Copenhagen:20270214T235900
 DTSTAMP:20270213T230000Z
 UID:b20270214111bf700bf
-DESCRIPTION: -  bf    (Aendret sidst: 06-12-2026 20:41:21)
+DESCRIPTION: -  bf    (Aendret sidst: 07-12-2026 16:41:16)
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:A Bagvagt
@@ -883,8 +815,8 @@ DTSTART;TZID=Europe/Copenhagen:20270217T073000
 DTEND;TZID=Europe/Copenhagen:20270217T150000
 DTSTAMP:20270217T063000Z
 UID:b20270217111dv07301500100Blaa
-DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-02-17 07:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-02-17 07:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-02-17 15:00:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -894,8 +826,8 @@ DTSTART;TZID=Europe/Copenhagen:20270218T073000
 DTEND;TZID=Europe/Copenhagen:20270218T150000
 DTSTAMP:20270218T063000Z
 UID:b20270218111dv07301500100AMAblaa
-DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-02-18 07:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-02-18 07:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-02-18 15:00:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -905,8 +837,8 @@ DTSTART;TZID=Europe/Copenhagen:20270219T073000
 DTEND;TZID=Europe/Copenhagen:20270219T143000
 DTSTAMP:20270219T063000Z
 UID:b20270219111dvf07301430100CT2
-DESCRIPTION:Hosinfo description: "07:30 - 14:30      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-02-19 07:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 14:30      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-02-19 07:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-02-19 14:30:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -916,7 +848,7 @@ DTSTART;TZID=Europe/Copenhagen:20270220T000000
 DTEND;TZID=Europe/Copenhagen:20270220T235900
 DTSTAMP:20270219T230000Z
 UID:b20270220111bf700bf
-DESCRIPTION: -  bf    (Aendret sidst: 06-12-2026 20:41:21)
+DESCRIPTION: -  bf    (Aendret sidst: 07-12-2026 16:41:16)
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY: /  bf
@@ -924,7 +856,7 @@ DTSTART;TZID=Europe/Copenhagen:20270221T000000
 DTEND;TZID=Europe/Copenhagen:20270221T235900
 DTSTAMP:20270220T230000Z
 UID:b20270221111bf700bf
-DESCRIPTION: -  bf    (Aendret sidst: 06-12-2026 20:41:21)
+DESCRIPTION: -  bf    (Aendret sidst: 07-12-2026 16:41:16)
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:>> Blaa  /  Senvagt
@@ -932,8 +864,8 @@ DTSTART;TZID=Europe/Copenhagen:20270222T090000
 DTEND;TZID=Europe/Copenhagen:20270222T163000
 DTSTAMP:20270222T080000Z
 UID:b20270222111SV09001630100BlaaSenvagt
-DESCRIPTION:Hosinfo description: "09:00 - 16:30      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-02-22 09:00:00+0100'\, t
+DESCRIPTION:Hosinfo description: "09:00 - 16:30      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-02-22 09:00:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-02-22 16:30:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -943,8 +875,8 @@ DTSTART;TZID=Europe/Copenhagen:20270223T073000
 DTEND;TZID=Europe/Copenhagen:20270223T150000
 DTSTAMP:20270223T063000Z
 UID:b20270223111dv07301500100AMAblaa
-DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-02-23 07:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-02-23 07:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-02-23 15:00:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -954,8 +886,8 @@ DTSTART;TZID=Europe/Copenhagen:20270224T073000
 DTEND;TZID=Europe/Copenhagen:20270224T150000
 DTSTAMP:20270224T063000Z
 UID:b20270224111dv07301500100Blaa
-DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-02-24 07:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-02-24 07:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-02-24 15:00:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -965,8 +897,8 @@ DTSTART;TZID=Europe/Copenhagen:20270225T073000
 DTEND;TZID=Europe/Copenhagen:20270225T150000
 DTSTAMP:20270225T063000Z
 UID:b20270225111dv07301500100Ekstra
-DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-02-25 07:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-02-25 07:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-02-25 15:00:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -976,8 +908,8 @@ DTSTART;TZID=Europe/Copenhagen:20270226T073000
 DTEND;TZID=Europe/Copenhagen:20270226T143000
 DTSTAMP:20270226T063000Z
 UID:b20270226111dvf07301430100CT1
-DESCRIPTION:Hosinfo description: "07:30 - 14:30      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-02-26 07:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 14:30      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-02-26 07:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-02-26 14:30:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -987,7 +919,7 @@ DTSTART;TZID=Europe/Copenhagen:20270227T000000
 DTEND;TZID=Europe/Copenhagen:20270227T235900
 DTSTAMP:20270226T230000Z
 UID:b20270227111bf700bf
-DESCRIPTION: -  bf    (Aendret sidst: 06-12-2026 20:41:21)
+DESCRIPTION: -  bf    (Aendret sidst: 07-12-2026 16:41:16)
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY: /  bf
@@ -995,7 +927,7 @@ DTSTART;TZID=Europe/Copenhagen:20270228T000000
 DTEND;TZID=Europe/Copenhagen:20270228T235900
 DTSTAMP:20270227T230000Z
 UID:b20270228111bf700bf
-DESCRIPTION: -  bf    (Aendret sidst: 06-12-2026 20:41:21)
+DESCRIPTION: -  bf    (Aendret sidst: 07-12-2026 16:41:16)
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY: /  bf
@@ -1003,7 +935,7 @@ DTSTART;TZID=Europe/Copenhagen:20270301T000000
 DTEND;TZID=Europe/Copenhagen:20270301T235900
 DTSTAMP:20270228T230000Z
 UID:b20270301111bf700bf
-DESCRIPTION: -  bf    (Aendret sidst: 06-12-2026 20:41:21)
+DESCRIPTION: -  bf    (Aendret sidst: 07-12-2026 16:41:16)
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Ekstra
@@ -1011,8 +943,8 @@ DTSTART;TZID=Europe/Copenhagen:20270302T073000
 DTEND;TZID=Europe/Copenhagen:20270302T150000
 DTSTAMP:20270302T063000Z
 UID:b20270302111dv07301500100Ekstra
-DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-03-02 07:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-03-02 07:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-03-02 15:00:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -1022,8 +954,8 @@ DTSTART;TZID=Europe/Copenhagen:20270303T073000
 DTEND;TZID=Europe/Copenhagen:20270303T150000
 DTSTAMP:20270303T063000Z
 UID:b20270303111dv07301500100CT2
-DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-03-03 07:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-03-03 07:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-03-03 15:00:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -1033,8 +965,8 @@ DTSTART;TZID=Europe/Copenhagen:20270304T073000
 DTEND;TZID=Europe/Copenhagen:20270304T150000
 DTSTAMP:20270304T063000Z
 UID:b20270304111dv07301500100Ekstra
-DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-03-04 07:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-03-04 07:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-03-04 15:00:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -1044,8 +976,8 @@ DTSTART;TZID=Europe/Copenhagen:20270305T073000
 DTEND;TZID=Europe/Copenhagen:20270305T143000
 DTSTAMP:20270305T063000Z
 UID:b20270305111dvf07301430100Blaa
-DESCRIPTION:Hosinfo description: "07:30 - 14:30      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-03-05 07:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 14:30      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-03-05 07:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-03-05 14:30:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -1055,8 +987,8 @@ DTSTART;TZID=Europe/Copenhagen:20270306T090000
 DTEND;TZID=Europe/Copenhagen:20270306T163000
 DTSTAMP:20270306T080000Z
 UID:b20270306111SV09001630100Senvagt
-DESCRIPTION:Hosinfo description: "09:00 - 16:30      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-03-06 09:00:00+0100'\, t
+DESCRIPTION:Hosinfo description: "09:00 - 16:30      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-03-06 09:00:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-03-06 16:30:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -1066,8 +998,8 @@ DTSTART;TZID=Europe/Copenhagen:20270307T073000
 DTEND;TZID=Europe/Copenhagen:20270307T150000
 DTSTAMP:20270307T063000Z
 UID:b20270307111dv07301500100Weekenddag
-DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-03-07 07:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-03-07 07:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-03-07 15:00:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -1077,7 +1009,7 @@ DTSTART;TZID=Europe/Copenhagen:20270308T000000
 DTEND;TZID=Europe/Copenhagen:20270308T235900
 DTSTAMP:20270307T230000Z
 UID:b20270308111bf700bf
-DESCRIPTION: -  bf    (Aendret sidst: 06-12-2026 20:41:21)
+DESCRIPTION: -  bf    (Aendret sidst: 07-12-2026 16:41:16)
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:>> Ekstra  /  Senvagt
@@ -1085,8 +1017,8 @@ DTSTART;TZID=Europe/Copenhagen:20270309T073000
 DTEND;TZID=Europe/Copenhagen:20270309T163000
 DTSTAMP:20270309T063000Z
 UID:b20270309111LSV07301630100EkstraSenvagt
-DESCRIPTION:Hosinfo description: "07:30 - 16:30      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-03-09 07:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 16:30      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-03-09 07:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-03-09 16:30:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -1096,8 +1028,8 @@ DTSTART;TZID=Europe/Copenhagen:20270310T073000
 DTEND;TZID=Europe/Copenhagen:20270310T150000
 DTSTAMP:20270310T063000Z
 UID:b20270310111dv07301500100Ekstra
-DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-03-10 07:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-03-10 07:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-03-10 15:00:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -1118,7 +1050,7 @@ DTSTART;TZID=Europe/Copenhagen:20270313T000000
 DTEND;TZID=Europe/Copenhagen:20270313T235900
 DTSTAMP:20270312T230000Z
 UID:b20270313111bf700bf
-DESCRIPTION: -  bf    (Aendret sidst: 06-12-2026 20:41:21)
+DESCRIPTION: -  bf    (Aendret sidst: 07-12-2026 16:41:16)
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY: /  bf
@@ -1126,7 +1058,7 @@ DTSTART;TZID=Europe/Copenhagen:20270314T000000
 DTEND;TZID=Europe/Copenhagen:20270314T235900
 DTSTAMP:20270313T230000Z
 UID:b20270314111bf700bf
-DESCRIPTION: -  bf    (Aendret sidst: 06-12-2026 20:41:21)
+DESCRIPTION: -  bf    (Aendret sidst: 07-12-2026 16:41:16)
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:a
@@ -1134,8 +1066,8 @@ DTSTART;TZID=Europe/Copenhagen:20270315T143000
 DTEND;TZID=Europe/Copenhagen:20270315T220000
 DTSTAMP:20270315T133000Z
 UID:b20270315111a14302200100a
-DESCRIPTION:Hosinfo description: "14:30 - 22:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-03-15 14:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "14:30 - 22:00      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-03-15 14:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-03-15 22:00:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -1145,8 +1077,8 @@ DTSTART;TZID=Europe/Copenhagen:20270316T073000
 DTEND;TZID=Europe/Copenhagen:20270316T150000
 DTSTAMP:20270316T063000Z
 UID:b20270316111dv07301500100Blaa
-DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-03-16 07:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-03-16 07:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-03-16 15:00:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -1156,8 +1088,8 @@ DTSTART;TZID=Europe/Copenhagen:20270317T073000
 DTEND;TZID=Europe/Copenhagen:20270317T150000
 DTSTAMP:20270317T063000Z
 UID:b20270317111dv07301500100Ekstra
-DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-03-17 07:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-03-17 07:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-03-17 15:00:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -1167,8 +1099,8 @@ DTSTART;TZID=Europe/Copenhagen:20270318T073000
 DTEND;TZID=Europe/Copenhagen:20270318T150000
 DTSTAMP:20270318T063000Z
 UID:b20270318111dv07301500100Ekstra
-DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-03-18 07:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-03-18 07:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-03-18 15:00:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -1178,8 +1110,8 @@ DTSTART;TZID=Europe/Copenhagen:20270319T090000
 DTEND;TZID=Europe/Copenhagen:20270319T163000
 DTSTAMP:20270319T080000Z
 UID:b20270319111SV09001630100EkstraSenvagt
-DESCRIPTION:Hosinfo description: "09:00 - 16:30      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-03-19 09:00:00+0100'\, t
+DESCRIPTION:Hosinfo description: "09:00 - 16:30      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-03-19 09:00:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-03-19 16:30:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -1189,7 +1121,7 @@ DTSTART;TZID=Europe/Copenhagen:20270320T000000
 DTEND;TZID=Europe/Copenhagen:20270320T235900
 DTSTAMP:20270319T230000Z
 UID:b20270320111bf700bf
-DESCRIPTION: -  bf    (Aendret sidst: 06-12-2026 20:41:21)
+DESCRIPTION: -  bf    (Aendret sidst: 07-12-2026 16:41:16)
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY: /  bf
@@ -1197,7 +1129,7 @@ DTSTART;TZID=Europe/Copenhagen:20270321T000000
 DTEND;TZID=Europe/Copenhagen:20270321T235900
 DTSTAMP:20270320T230000Z
 UID:b20270321111bf700bf
-DESCRIPTION: -  bf    (Aendret sidst: 06-12-2026 20:41:21)
+DESCRIPTION: -  bf    (Aendret sidst: 07-12-2026 16:41:16)
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Ul-3
@@ -1205,8 +1137,8 @@ DTSTART;TZID=Europe/Copenhagen:20270322T073000
 DTEND;TZID=Europe/Copenhagen:20270322T150000
 DTSTAMP:20270322T063000Z
 UID:b20270322111dv07301500100Ul3
-DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-03-22 07:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-03-22 07:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-03-22 15:00:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -1216,8 +1148,8 @@ DTSTART;TZID=Europe/Copenhagen:20270323T073000
 DTEND;TZID=Europe/Copenhagen:20270323T150000
 DTSTAMP:20270323T063000Z
 UID:b20270323111dv07301500100Blaa
-DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-03-23 07:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-03-23 07:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-03-23 15:00:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -1227,8 +1159,8 @@ DTSTART;TZID=Europe/Copenhagen:20270324T073000
 DTEND;TZID=Europe/Copenhagen:20270324T150000
 DTSTAMP:20270324T063000Z
 UID:b20270324111dv07301500100Ekstra
-DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-03-24 07:30:00+0100'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-03-24 07:30:00+0100'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-03-24 15:00:00+0100
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -1242,7 +1174,7 @@ DTSTART;TZID=Europe/Copenhagen:20270327T000000
 DTEND;TZID=Europe/Copenhagen:20270327T235900
 DTSTAMP:20270326T230000Z
 UID:b20270327111bf700bf
-DESCRIPTION: -  bf    (Aendret sidst: 06-12-2026 20:41:21)
+DESCRIPTION: -  bf    (Aendret sidst: 07-12-2026 16:41:16)
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY: /  bf
@@ -1250,7 +1182,7 @@ DTSTART;TZID=Europe/Copenhagen:20270328T000000
 DTEND;TZID=Europe/Copenhagen:20270328T235900
 DTSTAMP:20270327T230000Z
 UID:b20270328111bf700bf
-DESCRIPTION: -  bf    (Aendret sidst: 06-12-2026 20:41:21)
+DESCRIPTION: -  bf    (Aendret sidst: 07-12-2026 16:41:16)
 END:VEVENT
 BEGIN:VEVENT
 END:VEVENT
@@ -1260,8 +1192,8 @@ DTSTART;TZID=Europe/Copenhagen:20270330T073000
 DTEND;TZID=Europe/Copenhagen:20270330T150000
 DTSTAMP:20270330T053000Z
 UID:b20270330111dv07301500100CT3
-DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-03-30 07:30:00+0200'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-03-30 07:30:00+0200'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-03-30 15:00:00+0200
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -1271,8 +1203,8 @@ DTSTART;TZID=Europe/Copenhagen:20270331T073000
 DTEND;TZID=Europe/Copenhagen:20270331T163000
 DTSTAMP:20270331T053000Z
 UID:b20270331111LSV07301630100CT1Senvagt
-DESCRIPTION:Hosinfo description: "07:30 - 16:30      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-03-31 07:30:00+0200'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 16:30      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-03-31 07:30:00+0200'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-03-31 16:30:00+0200
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -1282,8 +1214,8 @@ DTSTART;TZID=Europe/Copenhagen:20270401T073000
 DTEND;TZID=Europe/Copenhagen:20270401T150000
 DTSTAMP:20270401T053000Z
 UID:b20270401111dv07301500100CT2
-DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-04-01 07:30:00+0200'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-04-01 07:30:00+0200'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-04-01 15:00:00+0200
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -1293,7 +1225,7 @@ DTSTART;TZID=Europe/Copenhagen:20270402T000000
 DTEND;TZID=Europe/Copenhagen:20270402T235900
 DTSTAMP:20270401T220000Z
 UID:b20270402111bf700bf
-DESCRIPTION: -  bf    (Aendret sidst: 06-12-2026 20:41:21)
+DESCRIPTION: -  bf    (Aendret sidst: 07-12-2026 16:41:16)
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:a
@@ -1301,8 +1233,8 @@ DTSTART;TZID=Europe/Copenhagen:20270403T143000
 DTEND;TZID=Europe/Copenhagen:20270403T220000
 DTSTAMP:20270403T123000Z
 UID:b20270403111a14302200100a
-DESCRIPTION:Hosinfo description: "14:30 - 22:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-04-03 14:30:00+0200'\, t
+DESCRIPTION:Hosinfo description: "14:30 - 22:00      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-04-03 14:30:00+0200'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-04-03 22:00:00+0200
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -1312,8 +1244,8 @@ DTSTART;TZID=Europe/Copenhagen:20270404T143000
 DTEND;TZID=Europe/Copenhagen:20270404T220000
 DTSTAMP:20270404T123000Z
 UID:b20270404111a14302200100a
-DESCRIPTION:Hosinfo description: "14:30 - 22:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-04-04 14:30:00+0200'\, t
+DESCRIPTION:Hosinfo description: "14:30 - 22:00      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-04-04 14:30:00+0200'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-04-04 22:00:00+0200
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -1323,8 +1255,8 @@ DTSTART;TZID=Europe/Copenhagen:20270405T090000
 DTEND;TZID=Europe/Copenhagen:20270405T163000
 DTSTAMP:20270405T070000Z
 UID:b20270405111SV09001630100EkstraSenvagt
-DESCRIPTION:Hosinfo description: "09:00 - 16:30      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-04-05 09:00:00+0200'\, t
+DESCRIPTION:Hosinfo description: "09:00 - 16:30      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-04-05 09:00:00+0200'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-04-05 16:30:00+0200
  '\, tz='Europe/Copenhagen')
 END:VEVENT
@@ -1334,9 +1266,17 @@ DTSTART;TZID=Europe/Copenhagen:20270406T073000
 DTEND;TZID=Europe/Copenhagen:20270406T150000
 DTSTAMP:20270406T053000Z
 UID:b20270406111dv07301500100AMAblaa
-DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 06-12
- -2026 20:41:21)"\nhosinfo_start = Timestamp('2027-04-06 07:30:00+0200'\, t
+DESCRIPTION:Hosinfo description: "07:30 - 15:00      (Aendret sidst: 07-12
+ -2026 16:41:16)"\nhosinfo_start = Timestamp('2027-04-06 07:30:00+0200'\, t
  z='Europe/Copenhagen') - hosinfo_end = Timestamp('2027-04-06 15:00:00+0200
  '\, tz='Europe/Copenhagen')
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY: /  bf
+DTSTART;TZID=Europe/Copenhagen:20270407T000000
+DTEND;TZID=Europe/Copenhagen:20270407T235900
+DTSTAMP:20270406T220000Z
+UID:b20270407111bf700bf
+DESCRIPTION: -  bf    (Aendret sidst: 07-12-2026 16:41:16)
 END:VEVENT
 END:VCALENDAR
